@@ -1,0 +1,19 @@
+--- charts-original/templates/rbac/clusterrole.yaml
++++ charts/templates/rbac/clusterrole.yaml
+@@ -60,6 +60,7 @@
+       - gatewayclasses
+       - gateways
+       - grpcroutes
++      - listenersets
+       - httproutes
+       - referencegrants
+       - tcproutes
+@@ -70,6 +71,7 @@
+       - gatewayclasses/status
+       - gateways/status
+       - grpcroutes/status
++      - listenersets/status
+       - httproutes/status
+       - tcproutes/status
+       - tlsroutes/status
+
